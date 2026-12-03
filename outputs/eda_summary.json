@@ -1,0 +1,48 @@
+{
+  "is_synthetic": true,
+  "train_shape": [
+    1460,
+    45
+  ],
+  "test_shape": [
+    1459,
+    44
+  ],
+  "target_col": "SalePrice",
+  "num_features": 27,
+  "cat_features": 16,
+  "duplicate_train_rows": 0,
+  "duplicate_test_rows": 0,
+  "missing_columns_count": 6,
+  "missing_top5": {
+    "FireplaceQu": 40.68,
+    "LotFrontage": 15.07,
+    "GarageFinish": 5.62,
+    "GarageYrBlt": 5.62,
+    "GarageType": 5.62
+  },
+  "target_stats": {
+    "count": 1460.0,
+    "mean": 267608.8,
+    "std": 144743.9,
+    "min": 40300.0,
+    "25%": 167275.0,
+    "50%": 232200.0,
+    "75%": 328950.0,
+    "max": 1089100.0
+  },
+  "target_skew_raw": 1.554,
+  "target_skew_log1p": -0.0238,
+  "target_iqr_upper_outliers": 63,
+  "grlivarea_lowprice_outliers": 2,
+  "top_correlations": {
+    "OverallQual": 0.7625,
+    "GrLivArea": 0.6303,
+    "TotRmsAbvGrd": 0.5966,
+    "1stFlrSF": 0.5619,
+    "FullBath": 0.5035,
+    "BedroomAbvGr": 0.5027,
+    "2ndFlrSF": 0.4688,
+    "TotalBsmtSF": 0.4023
+  }
+}

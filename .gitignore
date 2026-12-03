@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large temporary / OS / IDE files
+*.tmp
+*.temp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Keep project code, requirements, documentation, and submission tracked
+!requirements.txt
+!README.md
+!data/README.md
+!outputs/submission.csv
+

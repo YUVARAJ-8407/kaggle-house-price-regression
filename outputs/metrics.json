@@ -1,0 +1,213 @@
+{
+  "best_model": "Ridge",
+  "target_col": "SalePrice",
+  "use_log_target": true,
+  "is_synthetic": true,
+  "cv_folds": 5,
+  "n_train_rows": 1460,
+  "best_metrics": {
+    "Model": "Ridge",
+    "CV_RMSE": 35680.15,
+    "CV_MAE": 21338.27,
+    "CV_R2": 0.93919,
+    "CV_RMSLE": 0.1094,
+    "Train_CV_Seconds": 0.73
+  },
+  "model_comparison": [
+    {
+      "Model": "Ridge",
+      "CV_RMSE": 35680.15,
+      "CV_MAE": 21338.27,
+      "CV_R2": 0.93919,
+      "CV_RMSLE": 0.1094,
+      "Train_CV_Seconds": 0.73
+    },
+    {
+      "Model": "ElasticNet",
+      "CV_RMSE": 35802.01,
+      "CV_MAE": 20584.3,
+      "CV_R2": 0.93878,
+      "CV_RMSLE": 0.10704,
+      "Train_CV_Seconds": 0.61
+    },
+    {
+      "Model": "Lasso",
+      "CV_RMSE": 35821.09,
+      "CV_MAE": 20559.3,
+      "CV_R2": 0.93871,
+      "CV_RMSLE": 0.10702,
+      "Train_CV_Seconds": 0.83
+    },
+    {
+      "Model": "XGBoost",
+      "CV_RMSE": 41110.47,
+      "CV_MAE": 25208.59,
+      "CV_R2": 0.91928,
+      "CV_RMSLE": 0.12338,
+      "Train_CV_Seconds": 6.01
+    },
+    {
+      "Model": "LightGBM",
+      "CV_RMSE": 43362.02,
+      "CV_MAE": 27356.12,
+      "CV_R2": 0.91019,
+      "CV_RMSLE": 0.13204,
+      "Train_CV_Seconds": 4.76
+    },
+    {
+      "Model": "HistGradientBoosting",
+      "CV_RMSE": 43916.5,
+      "CV_MAE": 27458.63,
+      "CV_R2": 0.90788,
+      "CV_RMSLE": 0.13296,
+      "Train_CV_Seconds": 10.54
+    },
+    {
+      "Model": "RandomForest",
+      "CV_RMSE": 53754.48,
+      "CV_MAE": 35222.96,
+      "CV_R2": 0.86198,
+      "CV_RMSLE": 0.16955,
+      "Train_CV_Seconds": 4.74
+    }
+  ],
+  "feature_columns": [
+    "MSSubClass",
+    "MSZoning",
+    "LotFrontage",
+    "LotArea",
+    "Neighborhood",
+    "BldgType",
+    "HouseStyle",
+    "OverallQual",
+    "OverallCond",
+    "YearBuilt",
+    "YearRemodAdd",
+    "Exterior1st",
+    "ExterQual",
+    "Foundation",
+    "BsmtQual",
+    "TotalBsmtSF",
+    "HeatingQC",
+    "CentralAir",
+    "1stFlrSF",
+    "2ndFlrSF",
+    "GrLivArea",
+    "BsmtFullBath",
+    "BsmtHalfBath",
+    "FullBath",
+    "HalfBath",
+    "BedroomAbvGr",
+    "KitchenAbvGr",
+    "KitchenQual",
+    "TotRmsAbvGrd",
+    "Fireplaces",
+    "FireplaceQu",
+    "GarageType",
+    "GarageYrBlt",
+    "GarageFinish",
+    "GarageCars",
+    "GarageArea",
+    "WoodDeckSF",
+    "OpenPorchSF",
+    "PoolArea",
+    "MoSold",
+    "YrSold",
+    "SaleType",
+    "SaleCondition"
+  ],
+  "feature_defaults": {
+    "MSSubClass": 20.0,
+    "MSZoning": "RL",
+    "LotFrontage": 71.0,
+    "LotArea": 8850.0,
+    "Neighborhood": "NAmes",
+    "BldgType": "1Fam",
+    "HouseStyle": "1Story",
+    "OverallQual": 6.0,
+    "OverallCond": 5.0,
+    "YearBuilt": 1973.0,
+    "YearRemodAdd": 1984.0,
+    "Exterior1st": "VinylSd",
+    "ExterQual": "Gd",
+    "Foundation": "CBlock",
+    "BsmtQual": "Gd",
+    "TotalBsmtSF": 1141.0,
+    "HeatingQC": "Gd",
+    "CentralAir": "Y",
+    "1stFlrSF": 1290.0,
+    "2ndFlrSF": 0.0,
+    "GrLivArea": 1505.0,
+    "BsmtFullBath": 0.0,
+    "BsmtHalfBath": 0.0,
+    "FullBath": 2.0,
+    "HalfBath": 0.0,
+    "BedroomAbvGr": 4.0,
+    "KitchenAbvGr": 1.0,
+    "KitchenQual": "Gd",
+    "TotRmsAbvGrd": 8.0,
+    "Fireplaces": 1.0,
+    "FireplaceQu": "Gd",
+    "GarageType": "Attchd",
+    "GarageYrBlt": 1973.0,
+    "GarageFinish": "Unf",
+    "GarageCars": 2.0,
+    "GarageArea": 533.5,
+    "WoodDeckSF": 0.0,
+    "OpenPorchSF": 10.0,
+    "PoolArea": 0.0,
+    "MoSold": 7.0,
+    "YrSold": 2008.0,
+    "SaleType": "WD",
+    "SaleCondition": "Normal"
+  },
+  "evaluation": {
+    "RMSE": 35680.15,
+    "MAE": 21338.27,
+    "R2": 0.93919,
+    "residual_mean": 1551.33,
+    "residual_std": 35646.41,
+    "top_10_features": [
+      {
+        "Feature": "Neighborhood_IDOTRR",
+        "Importance": 0.21158958260872596
+      },
+      {
+        "Feature": "Neighborhood_NridgHt",
+        "Importance": 0.1901376330540636
+      },
+      {
+        "Feature": "Neighborhood_OldTown",
+        "Importance": 0.18151652466515034
+      },
+      {
+        "Feature": "Neighborhood_StoneBr",
+        "Importance": 0.17662348044727702
+      },
+      {
+        "Feature": "Neighborhood_NoRidge",
+        "Importance": 0.17354389950644597
+      },
+      {
+        "Feature": "Neighborhood_Edwards",
+        "Importance": 0.1471394232402351
+      },
+      {
+        "Feature": "Neighborhood_BrkSide",
+        "Importance": 0.1236345381466023
+      },
+      {
+        "Feature": "OverallQual",
+        "Importance": 0.11116031244290121
+      },
+      {
+        "Feature": "Neighborhood_Timber",
+        "Importance": 0.10070072999093813
+      },
+      {
+        "Feature": "Neighborhood_Sawyer",
+        "Importance": 0.09920504342114372
+      }
+    ]
+  }
+}
